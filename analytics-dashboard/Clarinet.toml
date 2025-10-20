@@ -1,0 +1,11 @@
+[project]
+name = "analytics-dashboard"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.on-chain]
+path = "contracts/on-chain.clar"
+depends_on = []
